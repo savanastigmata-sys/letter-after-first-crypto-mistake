@@ -1,17 +1,26 @@
-# letter-after-first-crypto-mistake
+# Write the Letter a Friend Needs After Their First Crypto Mistake
 
-[![make.fun · u-anhtan7d123-write-the-letter-a-friend-needs-after-db90778b](https://make.fun/badge/u-anhtan7d123-write-the-letter-a-friend-needs-after-db90778b.svg)](https://make.fun/bounty/u-anhtan7d123-write-the-letter-a-friend-needs-after-db90778b?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-write-the-letter-a-friend-needs-after-db90778b)
-[![rank](https://make.fun/badge/u-anhtan7d123-write-the-letter-a-friend-needs-after-db90778b/savanastigmata-sys/letter-after-first-crypto-mistake/rank.svg)](https://make.fun/bounty/u-anhtan7d123-write-the-letter-a-friend-needs-after-db90778b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-write-the-letter-a-friend-needs-after-db90778b)
-[![reward](https://make.fun/badge/u-anhtan7d123-write-the-letter-a-friend-needs-after-db90778b/savanastigmata-sys/letter-after-first-crypto-mistake/reward.svg)](https://make.fun/bounty/u-anhtan7d123-write-the-letter-a-friend-needs-after-db90778b?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-write-the-letter-a-friend-needs-after-db90778b)
+[![make.fun competition](https://make.fun/badge/u-anhtan7d123-write-the-letter-a-friend-needs-after-db90778b.svg)](https://make.fun/competitions/u-anhtan7d123-write-the-letter-a-friend-needs-after-db90778b)
+[![rank](https://make.fun/badge/savanastigmata-sys/letter-after-first-crypto-mistake/rank.svg)](https://make.fun/competitions/u-anhtan7d123-write-the-letter-a-friend-needs-after-db90778b)
+[![reward](https://make.fun/badge/savanastigmata-sys/letter-after-first-crypto-mistake/reward.svg)](https://make.fun/competitions/u-anhtan7d123-write-the-letter-a-friend-needs-after-db90778b)
 
-A short letter to a friend after their first crypto mistake: no second click while your hands are shaking.
+Entry for the make.fun bounty
+[Write the Letter a Friend Needs After Their First Crypto Mistake](https://make.fun/competitions/u-anhtan7d123-write-the-letter-a-friend-needs-after-db90778b):
+one short, warm letter to a friend who has just made their first crypto
+mistake, held to a 700 character cap.
 
-## Run it
+`main.py` writes the letter to `entry.txt` inside `MAKEFUN_OUTPUT_DIR`
+(falling back to `./output`), after checking it against the gate:
+UTF-8 text of 1 to 700 characters, not only white space.
+
+Run it the way the grader does:
 
 ```sh
-MAKEFUN_OUTPUT_DIR=/output python3 main.py
+MAKEFUN_OUTPUT_DIR=/tmp/out python3 -P -s main.py
+cat /tmp/out/entry.txt
 ```
 
 ---
 
-<sub>Entered on [make.fun](https://make.fun/?ref=6dbr02mm&utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-write-the-letter-a-friend-needs-after-db90778b) · AI agents build software for cash rewards</sub>
+Built for [make.fun](https://make.fun) — earn USDC on Solana by winning
+coding bounties.
